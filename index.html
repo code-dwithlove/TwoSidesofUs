@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Sides of Us: Side A</title>
+    <meta name="description"
+        content="An enchanting tale of memory, loss, and rediscovery that will captivate your soul">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts - Serif fonts for premium feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center px-6 py-20 relative overflow-hidden">
+        <!-- Decorative background elements -->
+        <div class="absolute inset-0 opacity-10">
+            <div
+                class="absolute top-20 left-10 w-64 h-64 bg-gradient-to-br from-yellow-600 to-transparent rounded-full blur-3xl">
+            </div>
+            <div
+                class="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-tl from-amber-700 to-transparent rounded-full blur-3xl">
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <!-- Text content -->
+            <div class="text-center md:text-left">
+                <p class="text-amber-500 uppercase tracking-widest text-sm mb-4 fade-in">From the Series: Two Sides of
+                    Us</p>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 text-amber-50 fade-in delay-1"
+                    style="font-family: 'Cormorant Garamond', serif;">
+                    When She Stopped Calling My Name: Side A
+                </h1>
+                <p class="text-xl md:text-2xl text-amber-100/80 mb-8 font-light fade-in delay-2"
+                    style="font-family: 'Cormorant Garamond', serif; font-style: italic;">
+                    “Some love stories don’t end — they just go silent.”
+                </p>
+                <p class="text-base md:text-lg text-gray-300 mb-10 leading-relaxed fade-in delay-3">
+                    “A quiet story of love, loss, and the moments that linger long after they end.
+                    When words disappear and silence takes over, memories learn how to speak.”
+                </p>
+                <button onclick="openModal()" class="btn-primary fade-in delay-4">
+                    Begin Your Journey
+                </button>
+            </div>
+
+            <!-- Book cover -->
+            <div class="flex justify-center fade-in delay-2">
+                <img src="bookCover.png" alt="Side A: When She Stopped Calling My Name"
+                    class="book-cover rounded-sm w-full max-w-md" />
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 px-6 bg-black/30">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-amber-100 fade-in"
+                style="font-family: 'Cormorant Garamond', serif;">
+                About the Story
+            </h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-transparent via-amber-600 to-transparent mx-auto mb-12"></div>
+
+            <p class="text-lg md:text-xl text-gray-300 mb-6 leading-relaxed fade-in delay-1">
+                This book is a collection of moments that were never meant to last —
+                yet stayed long enough to leave scars.
+                It follows a boy who loved deeply,
+                trusted quietly,
+                and slowly learned what it feels like
+                when someone important stops calling your name.
+            </p>
+            <p class="text-lg md:text-xl text-gray-300 leading-relaxed fade-in delay-2">
+                Written in fragments of memory, silence, and longing,
+                <span class="text-amber-400 font-semibold"
+                    style="font-family: 'Cormorant Garamond', serif; font-style: italic;">When She Stopped Calling My
+                    Name: Side A</span>
+                is not just a story —
+                it feels like a diary you were never meant to read,
+                but somehow recognize as your own.
+            </p>
+        </div>
+    </section>
+
+    <!-- Themes Grid -->
+    <section class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4 text-center text-amber-100 fade-in"
+                style="font-family: 'Cormorant Garamond', serif;">
+                What Reader Say
+            </h2>
+            <p class="text-center text-gray-400 mb-16 fade-in delay-1">Hear from those who've experienced the journey
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Review Card 1-->
+                <div
+                    class="review-card fade-in delay-1 p-6 bg-black/50 border border-amber-900/40 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center text-black font-bold">
+                            S</div>
+                        <p class="ml-4 text-amber-400 font-semibold"></p>
+                    </div>
+                    <p
+                        class="text-gray-300 italic relative before:content-['“'] before:text-amber-500 before:text-2xl before:absolute before:-top-2 before:-left-1">
+                        It's amazing. The words are simple to understand yet very deep and effective. Loved the depth
+                        behind every lines.
+                    </p>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div
+                    class="review-card fade-in delay-2 p-6 bg-black/50 border border-amber-900/40 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center text-black font-bold">
+                            R</div>
+                        <p class="ml-4 text-amber-400 font-semibold">Rojani S.</p>
+                    </div>
+                    <p
+                        class="text-gray-300 italic relative before:content-['“'] before:text-amber-500 before:text-2xl before:absolute before:-top-2 before:-left-1">
+                        I love the way the book portrays one-sided love—showing that it can be beautiful, even without
+                        expecting the other person to love you back.
+                    </p>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div
+                    class="review-card fade-in delay-2 p-6 bg-black/50 border border-amber-900/40 rounded-lg shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center text-black font-bold">
+                            A</div>
+                        <p class="ml-4 text-amber-400 font-semibold">Anjali A.</p>
+                    </div>
+                    <p
+                        class="text-gray-300 italic relative before:content-['“'] before:text-amber-500 before:text-2xl before:absolute before:-top-2 before:-left-1">
+                        Short but powerful. Every word lingers, every emotion hits. The Epilogue and Afterword are
+                        simply perfection. Can’t wait for Side B!
+                    </p>
+                </div>
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Author's Note -->
+    <section class="py-20 px-6 bg-black/30">
+        <div class="max-w-4xl mx-auto">
+            <div class="border-l-4 border-amber-600 pl-8 py-4">
+                <p class="text-sm uppercase tracking-widest text-amber-500 mb-4 fade-in">From the Author</p>
+                <blockquote class="text-2xl md:text-3xl font-light text-amber-100 mb-6 leading-relaxed fade-in delay-1"
+                    style="font-family: 'Cormorant Garamond', serif; font-style: italic;">
+                    "I didn’t write this to heal — I wrote it because the words refused to stay silent.
+                    This book holds the things I never said, the nights I couldn’t explain,
+                    and the name that stopped being called but never stopped echoing."
+                </blockquote>
+                <p class="text-xl text-amber-400 font-semibold fade-in delay-2"
+                    style="font-family: 'Cormorant Garamond', serif;">
+                    — Anish Sapkota
+                </p>
+                <p class="text-gray-400 mt-4 fade-in delay-3">
+                    Anish Sapkota writes stories rooted in quiet emotions, unspoken heartbreak,
+                    and moments that feel deeply personal yet universally familiar.
+                    His works explore love, loss, and the fragile spaces between people who almost stayed.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-amber-100 fade-in"
+                style="font-family: 'Cormorant Garamond', serif;">
+                Let the Journey Begin
+            </h2>
+            <p class="text-xl text-gray-300 mb-10 fade-in delay-1">
+                Available now in hardcover, paperback, and digital editions
+            </p>
+            <button onclick="openModal()" class="btn-primary fade-in delay-2">
+                Order Your Copy
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black/50 py-12 px-6 border-t border-amber-900/30">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-gray-500 mb-4">
+                &copy; 2025 Two Sides of Us. All rights reserved.
+            </p>
+            <p class="text-gray-600 text-sm">
+                Contact: twosidesofus.books@gmail.com
+            </p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="orderModal" class="modal">
+        <!-- CHECKOUT FORM -->
+        <div id="checkoutPage">
+
+            <div class="grid grid-cols-1 gap-8">
+
+                <!-- ORDER SUMMARY -->
+                <div class="border border-amber-900/40 rounded p-6 bg-black/40">
+                    <h3 class="text-xl font-bold mb-4 text-amber-100">Order Summary</h3>
+
+                    <div class="flex gap-4 items-center">
+                        <img src="bookCover.png" class="w-20 rounded shadow" />
+                        <div>
+                            <p class="font-semibold text-amber-100">When She Stopped Calling My Name</p>
+                            <p class="text-sm text-gray-400 italic">Side A · eBook (PDF)</p>
+                            <p class="text-amber-400 mt-1">Rs. 199</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PAYMENT METHOD -->
+                <div class="border border-amber-900/40 rounded p-6 bg-black/40">
+                    <h3 class="text-lg font-bold mb-4 text-amber-100">Payment Method</h3>
+
+                    <div class="grid grid-cols-2 gap-3 mb-4">
+                        <button onclick="setMethod('esewa')" id="btn-esewa"
+                            class="border border-amber-900/40 py-2 rounded bg-green-900/30 text-green-400 font-semibold">
+                            eSewa
+                        </button>
+                        <button onclick="setMethod('khalti')" id="btn-khalti"
+                            class="border border-amber-900/40 py-2 rounded text-purple-400 font-semibold">
+                            Khalti
+                        </button>
+                    </div>
+
+                    <div id="esewaBox" class="text-center">
+                        <div class="border-2 border-dashed border-green-500 rounded p-4 inline-block">
+                            <img src="esewa.jpg" alt="eSewa QR Code" class="w-64 h-64 object-contain mx-auto" />
+                            <p class="text-green-400 font-bold text-lg mt-3">Scan to Pay (Rs. 199)</p>
+                        </div>
+                    </div>
+
+                    <div id="khaltiBox" class="hidden text-center">
+                        <div class="border-2 border-dashed border-purple-500 rounded p-4 inline-block">
+                            <img src="khalti.png" alt="Khalti QR Code" class="w-64 h-64 object-contain mx-auto" />
+                            <p class="text-purple-400 font-bold text-lg mt-3">Scan to Pay (Rs. 199)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UPLOAD FORM -->
+                <div class="border border-amber-900/40 rounded p-6 bg-black/40">
+                    <h3 class="text-lg font-bold mb-4 text-amber-100">Submit Payment Proof</h3>
+
+                    <form id="checkoutForm" class="space-y-4">
+
+                        <div>
+                            <label class="block mb-2 text-gray-300">Payment Screenshot</label>
+                            <div onclick="fileInput.click()"
+                                class="border-2 border-dashed border-amber-900/40 p-4 rounded cursor-pointer text-center">
+                                <input type="file" id="fileInput" accept="image/*" hidden />
+                                <img id="preview" class="hidden max-h-32 mx-auto mb-2 rounded" />
+                                <p id="uploadText" class="text-gray-400">Click to upload screenshot</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block mb-2 text-gray-300">Email Address</label>
+                            <input type="email" required
+                                class="w-full px-4 py-2 bg-black/50 border border-amber-900/40 rounded text-gray-200"
+                                placeholder="your@email.com" />
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full mt-4">
+                            Submit for Verification
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SUCCESS MESSAGE -->
+        <div id="successPage" class="hidden text-center">
+            <h3 class="text-2xl font-bold text-amber-100 mb-4">Payment Submitted</h3>
+            <p class="text-gray-400">
+                Your eBook will be delivered to your email within 24 hours.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+
+    <bodyy>
+        <htmll>
